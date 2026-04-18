@@ -1,0 +1,9 @@
+# ninja log v6
+30	461	7981398979604592	CMakeFiles/kmeans_common.dir/src/common/cli.cpp.obj	798495240c3874f6
+48	509	7981398979786430	CMakeFiles/kmeans_common.dir/src/common/reporting.cpp.obj	2ce4f66f95748aa9
+37	548	7981398979678203	CMakeFiles/kmeans_common.dir/src/common/dataset.cpp.obj	9d1d05f7ef63108a
+43	625	7981398979728216	CMakeFiles/kmeans_common.dir/src/common/kmeans.cpp.obj	8282624476de0d00
+625	679	7981398985559659	kmeans_common.lib	833ccedb854743b5
+54	2591	7981398979841512	CMakeFiles/kmeans_cuda.dir/src/cuda/main.cu.obj	6ba60387c6a36b5f
+2595	2889	7981399005261828	CMakeFiles/kmeans_cuda.dir/cmake_device_link.obj	85ad34375de55928
+2889	3182	7981399008195277	kmeans_cuda.exe	78387d51a318e535
